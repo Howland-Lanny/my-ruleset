@@ -1,8 +1,15 @@
 payload:
-# 书源
-  - shuyuan.org
-# 4k影视
+# 影视
+  # 4k影视
   - www.4kvms.org
   - 4kvm.staticimgjs.org
   - 4k.dmservce.org
   - cs.wuxiais.com
+  
+# 阅读
+  # 书源
+  - shuyuan.org
+
+# 黄
+  # 小黄书xchnia
+  - xchina.co
