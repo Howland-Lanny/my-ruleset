@@ -1,4 +1,10 @@
 payload:
+  #自己的域名
+  - '.764224.xyz'
+
+  #cloudflare内网穿透
+  - 'argotunnel.com'
+  
 # 影视
   # 4k影视
   - www.4kvms.org
