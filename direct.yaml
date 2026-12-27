@@ -1,25 +1,25 @@
 payload:
-  #自己的域名
-  - '.764224.xyz'
+  # 自己的域名
+  - DOMAIN-SUFFIX,764224.xyz
 
-  #cloudflare内网穿透
-  - 'argotunnel.com'
-  
-# 影视
+  # cloudflare 内网穿透
+  - DOMAIN-SUFFIX,argotunnel.com
+
+  # 影视
   # 4k影视
-  - www.4kvms.org
-  - 4kvm.staticimgjs.org
-  - 4k.dmservce.org
-  - cs.wuxiais.com
-  
-# 阅读
-  # 书源
-  - shuyuan.org
+  - DOMAIN,www.4kvms.org
+  - DOMAIN,4kvm.staticimgjs.org
+  - DOMAIN,4k.dmservce.org
+  - DOMAIN,cs.wuxiais.com
 
-# 黄
-  # 小黄书xchnia
-  - xchina.co
-  - img.xchina.io
-  - r2.xchina.download
-  - upload.xchina.io
-  - cdn.xchina.download
+  # 阅读
+  # 书源
+  - DOMAIN-SUFFIX,shuyuan.org
+
+  # 黄
+  # 小黄书xchina
+  - DOMAIN-SUFFIX,xchina.co
+  - DOMAIN,img.xchina.io
+  - DOMAIN,r2.xchina.download
+  - DOMAIN,upload.xchina.io
+  - DOMAIN,cdn.xchina.download
