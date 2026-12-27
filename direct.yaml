@@ -23,3 +23,6 @@ payload:
   - DOMAIN,r2.xchina.download
   - DOMAIN,upload.xchina.io
   - DOMAIN,cdn.xchina.download
+  # 1024BT
+  - DOMAIN-SUFFIX,1024208.xyz
+  - DOMAIN-SUFFIX,1024209.xyz
