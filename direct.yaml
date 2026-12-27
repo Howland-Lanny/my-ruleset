@@ -1,5 +1,5 @@
 payload:
-  # 自己的域名
+  # 域名
   - DOMAIN-SUFFIX,764224.xyz
 
   # cloudflare 内网穿透
