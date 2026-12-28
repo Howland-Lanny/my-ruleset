@@ -11,6 +11,8 @@ payload:
   - DOMAIN,4kvm.staticimgjs.org
   - DOMAIN,4k.dmservce.org
   - DOMAIN,cs.wuxiais.com
+  # pomo影视
+  - DOMAIN-SUFFIX,pomo.mom
 
   # 阅读
   # 书源
